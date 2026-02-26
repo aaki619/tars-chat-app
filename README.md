@@ -27,7 +27,7 @@ A real-time, full-stack chat application built for the Tars Full-stack Engineer 
 - **Auth**: Clerk
 
 ##  Installation
-1. Clone the repo: `git clone <your-repo-link>`
+1. Clone the repo: `git clone https://github.com/aaki619/tars-chat-app.git`
 2. Install dependencies: `npm install`
 3. Set up `.env.local` with your Clerk and Convex keys.
 4. Run development server: `npx convex dev` and `npm run dev`
