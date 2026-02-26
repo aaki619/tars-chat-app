@@ -1,36 +1,33 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Tars Chat App - Internship Coding Challenge 2026
 
-## Getting Started
+A real-time, full-stack chat application built for the Tars Full-stack Engineer Internship challenge.
 
-First, run the development server:
+##  Live Demo
+[Insert your Vercel Link Here]
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## ✨ Features Implemented (All 14 Requirements)
+1. **Authentication**: Secure login/logout via Clerk.
+2. **User List & Search**: Discovery of all registered users with real-time search.
+3. **One-on-One DMs**: Private real-time messaging using Convex.
+4. **Smart Timestamps**: Contextual time/date display (Today, Older, Different Year).
+5. **Empty States**: Helpful messages for no chats or search results.
+6. **Responsive Layout**: Mobile-first design with Tailwind CSS.
+7. **Online/Offline Status**: Real-time green indicators and "Last Seen" tracking.
+8. **Typing Indicator**: Debounced "typing..." animation.
+9. **Unread Message Count**: Real-time notification badges in the sidebar.
+10. **Smart Auto-Scroll**: Automatic scrolling to new messages with manual override.
+11. **Delete Messages**: Soft delete functionality for user's own messages.
+12. **File/Image Sharing**: Support for uploading and viewing images in chat.
+13. **Loading States**: Smooth UI transitions and skeleton loaders.
+14. **Group Chat**: Ability to create and participate in multi-user groups.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+##  Tech Stack
+- **Frontend**: Next.js 14, Tailwind CSS, Lucide React
+- **Backend**: Convex (Real-time Database & Functions)
+- **Auth**: Clerk
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+##  Installation
+1. Clone the repo: `git clone <your-repo-link>`
+2. Install dependencies: `npm install`
+3. Set up `.env.local` with your Clerk and Convex keys.
+4. Run development server: `npx convex dev` and `npm run dev`
